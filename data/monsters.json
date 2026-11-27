@@ -10416,7 +10416,29 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Floresta Antiga"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Ermo Selvagem"
+            },
+            {
+                "id": 103,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 63,
@@ -10502,7 +10524,14 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            }
+        ]
     },
     {
         "id": 64,
@@ -10608,7 +10637,24 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Floresta Antiga"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Planaltos de Coral"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 65,
@@ -10695,7 +10741,24 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 66,
@@ -10858,7 +10921,29 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Vale Putrefato"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 103,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 67,
@@ -10944,7 +11029,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 68,
@@ -11030,7 +11127,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 69,
@@ -11119,7 +11228,24 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Ermo Selvagem"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 70,
@@ -11196,7 +11322,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 71,
@@ -11285,7 +11423,29 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Floresta Antiga"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Ermo Selvagem"
+            },
+            {
+                "id": 103,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 72,
@@ -11382,7 +11542,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Vale Putrefato"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 73,
@@ -11488,7 +11660,24 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Ilha de Origem"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            }
+        ]
     },
     {
         "id": 74,
@@ -11618,7 +11807,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 75,
@@ -11704,7 +11905,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Planaltos de Coral"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 76,
@@ -11794,7 +12007,24 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Ermo Selvagem"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Floresta Antiga"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 77,
@@ -11918,7 +12148,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Floresta Antiga"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 78,
@@ -11999,7 +12241,14 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Ilha de Origem"
+            }
+        ]
     },
     {
         "id": 79,
@@ -12218,7 +12467,34 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Floresta Antiga"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Ermo Selvagem"
+            },
+            {
+                "id": 103,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 104,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 80,
@@ -12313,7 +12589,24 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Floresta Antiga"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Vale Putrefato"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 81,
@@ -12422,7 +12715,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 82,
@@ -12546,7 +12851,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Floresta Antiga"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 83,
@@ -12683,7 +13000,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 84,
@@ -12807,7 +13136,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 85,
@@ -12948,7 +13289,19 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 86,
@@ -13035,7 +13388,24 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            },
+            {
+                "id": 101,
+                "zoneCount": 0,
+                "name": "Recesso dos Anciãos"
+            },
+            {
+                "id": 102,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 87,
@@ -13111,7 +13481,14 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Vale Isolado"
+            }
+        ]
     },
     {
         "id": 88,
@@ -13184,7 +13561,14 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Terras Guias"
+            }
+        ]
     },
     {
         "id": 89,
@@ -13271,7 +13655,14 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            }
+        ]
     },
     {
         "id": 90,
@@ -13504,7 +13895,14 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Vale Isolado"
+            }
+        ]
     },
     {
         "id": 91,
@@ -13590,7 +13988,14 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Fronteira Glacial"
+            }
+        ]
     },
     {
         "id": 92,
@@ -13677,6 +14082,13 @@
                 "condition": null
             }
         ],
-        "rewards": []
+        "rewards": [],
+        "locations": [
+            {
+                "id": 100,
+                "zoneCount": 0,
+                "name": "Castelo Schrade"
+            }
+        ]
     }
 ]

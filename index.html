@@ -1,55 +1,151 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <link rel="icon" href ='./favicons/favicon-16x16.png'>
-    <link rel="stylesheet" href="./css/style.css">
+    <title>Bestiário — Monster Hunter</title>
 
+    <link rel="icon" href="./favicons/favicon-16x16.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
 
     <script src="./js/script.js" defer></script>
 </head>
 <body>
-    
-    <main>
-
-        <img src ='./images/bestiario.jpeg' alt='Bestiário' class="bestiario">
-        <img class="monstro_img" src="" alt="" />
-
-        <h1 class="monstro_data">
-            <span class="monstro_name"></span>
-            <span class="monstro_type"></span>
-        </h1>
-
-        <div class="monstro_info">
-            <p class="monstro_elementos"></p>
-            <p class="monstro_fraquezas"></p>
-            <p class="monstro_resistencias"></p>
-            <p class="monstro_habitats"></p>
+    <header class="guild-header">
+        <div class="guild-title-wrap">
+            <span class="guild-eyebrow">Comissão de Pesquisa · Novo Mundo</span>
+            <h1 class="guild-title">Bestiário de Monster Hunter</h1>
         </div>
 
-        <div class="monstro_description"></div>
+        <div class="guild-controls">
+            <form class="form_search" autocomplete="off">
+                <label for="inputMonstro" class="sr-only">Buscar monstro</label>
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <input
+                        type="search"
+                        id="inputMonstro"
+                        name="monstro"
+                        class="input_search"
+                        placeholder="Buscar monstro (ex: Rathalos, Nergigante...)"
+                        aria-autocomplete="list"
+                        aria-controls="searchSuggestions"
+                    />
+                </div>
+                <ul id="searchSuggestions" class="search-suggestions" role="listbox" hidden></ul>
+            </form>
 
-        <form class='form_search'>
-            <label for="inputMonstro" class="sr-only"></label>
-                <input
-                    type="search"
-                    id="inputMonstro"
-                    name="monstro"
-                    class="input_search"
-                    placeholder="Buscar monstro..."
-                    required
-                />
-
-        </form>
-
-        <div class = "buttons">
-            <button class = "btn_prev">Anterior &lt-</button>
-            <button class = "btn_next">Próximo -></button>
+            <div class="filter-tabs" role="group" aria-label="Filtrar monstros">
+                <button type="button" class="filter-btn active" data-filter="large">Grandes</button>
+                <button type="button" class="filter-btn" data-filter="all">Todos</button>
+            </div>
         </div>
+    </header>
+
+    <main class="book-stage">
+        <div class="book-cover">
+            <div class="book-pages-edge book-pages-edge--left" aria-hidden="true"></div>
+            <div class="book-pages-edge book-pages-edge--right" aria-hidden="true"></div>
+
+            <div class="book" id="bestiaryBook">
+                <!-- Página Esquerda -->
+                <section class="page page-left" aria-label="Identificação e descrição do monstro">
+                    <div class="page-content" id="pageLeftContent">
+                        <div class="page-meta">
+                            <span class="monstro_index">#01</span>
+                            <span class="monstro_size_badge">Monstro Grande</span>
+                        </div>
+
+                        <div class="monstro_emblem">
+                            <img class="monstro_img" src="./images/interrogacao.png" alt="Monstro" />
+                        </div>
+
+                        <div class="monstro_data">
+                            <h2 class="monstro_name">Carregando...</h2>
+                            <span class="monstro_type"></span>
+                        </div>
+
+                        <div class="ornament-divider" aria-hidden="true">
+                            <span></span><em>❖</em><span></span>
+                        </div>
+
+                        <div class="monstro_description_wrap">
+                            <p class="monstro_description"></p>
+                        </div>
+                    </div>
+
+                    <footer class="page-footer page-footer--left">
+                        <button type="button" class="nav-btn btn_prev" aria-label="Monstro anterior">
+                            <span class="nav-arrow">←</span>
+                            <span>Anterior</span>
+                        </button>
+                        <span class="page-num page-num--left"></span>
+                    </footer>
+                </section>
+
+                <!-- Página Direita -->
+                <section class="page page-right" aria-label="Detalhes de combate e habitats">
+                    <div class="page-content" id="pageRightContent">
+                        <div class="page-heading">
+                            <span>Notas de Campo &amp; Combate</span>
+                        </div>
+
+                        <div class="monstro_info visible">
+                            <div class="info-section">
+                                <h3 class="info-label">Elementos</h3>
+                                <div class="monstro_elementos info-badges"></div>
+                            </div>
+
+                            <div class="info-section">
+                                <h3 class="info-label">Fraquezas</h3>
+                                <div class="monstro_fraquezas weakness-grid"></div>
+                            </div>
+
+                            <div class="info-section">
+                                <h3 class="info-label">Resistências</h3>
+                                <div class="monstro_resistencias info-badges"></div>
+                            </div>
+
+                            <div class="info-section">
+                                <h3 class="info-label">Habitats</h3>
+                                <div class="monstro_habitats habitat-list"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <footer class="page-footer page-footer--right">
+                        <span class="page-num page-num--right"></span>
+                        <button type="button" class="nav-btn btn_next" aria-label="Próximo monstro">
+                            <span>Próximo</span>
+                            <span class="nav-arrow">→</span>
+                        </button>
+                    </footer>
+                </section>
+
+                <!-- Lombada central com sombra realista -->
+                <div class="book-spine" aria-hidden="true"></div>
+
+                <!-- Folha 3D animada para o efeito de passar a página -->
+                <div class="page-flipper" id="pageFlipper" aria-hidden="true">
+                    <div class="flip-face flip-front">
+                        <div class="flip-content"></div>
+                        <div class="flip-lighting"></div>
+                    </div>
+                    <div class="flip-face flip-back">
+                        <div class="flip-content"></div>
+                        <div class="flip-lighting"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="keyboard-hint">Dica: use as setas <kbd>←</kbd> <kbd>→</kbd> do teclado para folhear o bestiário</p>
     </main>
-
-
 </body>
 </html>
